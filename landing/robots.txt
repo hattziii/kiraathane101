@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kiraathane101-landing.vercel.app/sitemap.xml

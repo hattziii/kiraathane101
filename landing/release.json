@@ -1,0 +1,16 @@
+{
+  "tag_name": "v1.1.0",
+  "name": "Kıraathane 101 v1.1.0 — Kıraathane Gecesi",
+  "published_at": "2026-12-23T13:42:37Z",
+  "html_url": "https://github.com/hattziii/kiraathane101/releases/tag/v1.1.0",
+  "sha256": "b94474ea503c469803caa7a984836f88d2ceefa0c2e0ab8a2cc7293de973c64e",
+  "assets": [
+    {
+      "name": "Kiraathane101.exe",
+      "size": 132384216,
+      "digest": "sha256:b94474ea503c469803caa7a984836f88d2ceefa0c2e0ab8a2cc7293de973c64e",
+      "browser_download_url": "https://github.com/hattziii/kiraathane101/releases/download/v1.1.0/Kiraathane101.exe"
+    }
+  ],
+  "body": "## Kıraathane 101 v1.1.0 — \"Kıraathane Gecesi\"\n\n- **Kıraathane Gecesi Modu (Varsayılan):** `[R]` Rest Çek (*\"Açıyorum Ulan!\"* — 2 turda aç x2, açamazsan +202), `[E]` Yan Gözle Dikiz / `[F]` Suçüstü (`+101`), el sonu `1,2 sn` ıstaka devirme ve ağır kaybedene `[G]` Masayı Devir! *(Klasik isteyenler için Saf 101 Masası menüde.)*\n- **Beyoğlu Gece Atmosferi & 3D Ses:** 3 ışıklı yeni gece sahnesi, yağmurlu pencere, son 10 taşta opsiyonel sıcak Gaz Lambası, yenilenen çay/çuha/duman ve `AudioStreamPlayer3D` konumsal kıraathane sesleri (gong/zil kaldırıldı, içecek-duyarlı diyaloglar eklendi).\n- **Istaka 2.0 & 101 Kural İyileştirmeleri:** Serbest 3D taş sürükleme, araya kaydırma (insert), boşluksuz bitişik per bölme, sağ tıkla per hariç tutma, `4x (-404)` çarpan istiflemesi, 4 kural hatası düzeltmesi, dürüst `Kolay/Orta/Usta` botlar (`1x / 1.5x / 2x` hız) ve tek oyunculu maç ortası devam etme (Resume).\n- **Çok Oyunculu Yükseltmesi:** İnternet kopunca **30 sn görünmez koltuk koruma (REJOIN)**, **lobi ve maç içi anlık isim değiştirme** (Türkçe ek uyumlu Yazboz/Adisyon senkronu), Host **Kapı Zili** katılım onayı ve güçlendirilmiş relay güvenliği.\n- **Performans & Açılış:** 106 canlı SubViewport yerine tek **2K taş atlası** (belirgin Sarı kontrastı), `Düşük / Orta / Sinematik` grafik profilleri, sade `BootLoader` açılışı, banding'siz dithered stüdyo girişi ve **0 ObjectDB exit leak**."
+}
