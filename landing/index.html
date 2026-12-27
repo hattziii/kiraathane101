@@ -6,38 +6,50 @@
   <title>Kıraathane 101 — Gerçek 3D Kıraathane Atmosferinde 101 Okey</title>
   <meta name="description" content="Gerçek 3D birinci şahıs Türk kıraathanesi atmosferinde ücretsiz, reklamsız, sıfır P2W 101 Okey. 4 harfli oda koduyla arkadaşlarınla masaya otur, çayını nargileni söyle." />
   <meta name="theme-color" content="#140F0B" />
+  <link rel="canonical" href="https://kiraathane101-landing.vercel.app/" />
 
   <!-- Favicon -->
-  <link rel="icon" href="assets/favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" href="assets/logo.png" />
-  <link rel="apple-touch-icon" href="assets/logo.png" />
+  <link rel="icon" href="assets/favicon.ico?v=1.1.0" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="80x80" href="assets/logo-80.png?v=1.1.0" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=1.1.0" />
 
   <!-- OpenGraph (WhatsApp, Discord, LinkedIn, Facebook) -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="tr_TR" />
   <meta property="og:site_name" content="Kıraathane 101" />
+  <meta property="og:url" content="https://kiraathane101-landing.vercel.app/" />
   <meta property="og:title" content="Kıraathane 101 — Gerçek 3D Kıraathane Atmosferinde 101 Okey" />
-  <meta property="og:description" content="4 kişilik bulut odalar, sıfır P2W, sıfır reklam, 3D Yazboz, çay/nargile/adisyon keyfi. Windows için ücretsiz tek parça .exe." />
-  <meta property="og:image" content="assets/hero_fps.webp" />
-  <meta property="og:image:type" content="image/webp" />
-  <meta property="og:image:width" content="1920" />
-  <meta property="og:image:height" content="1080" />
+  <meta property="og:description" content="4 kişilik bulut odalar, Kıraathane Gecesi modu, sıfır P2W, sıfır reklam, 3D Yazboz, çay/nargile/adisyon keyfi. Windows için ücretsiz tek parça .exe." />
+  <meta property="og:image" content="https://kiraathane101-landing.vercel.app/assets/og-cover.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Kıraathane 101 — 3D Birinci Şahıs 101 Okey Masası" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Kıraathane 101 — Gerçek 3D Kıraathane Atmosferinde 101 Okey" />
-  <meta name="twitter:description" content="4 kişilik bulut odalar, sıfır P2W, sıfır reklam, çay/nargile/adisyon keyfi. Windows 64-bit için tamamen ücretsiz." />
-  <meta name="twitter:image" content="assets/hero_fps.webp" />
+  <meta name="twitter:description" content="4 kişilik bulut odalar, Kıraathane Gecesi modu, sıfır P2W, sıfır reklam, çay/nargile/adisyon keyfi. Windows 64-bit için tamamen ücretsiz." />
+  <meta name="twitter:image" content="https://kiraathane101-landing.vercel.app/assets/og-cover.jpg" />
+  <meta name="twitter:image:alt" content="Kıraathane 101 — 3D Birinci Şahıs 101 Okey Masası" />
 
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=1.1.0" />
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+
   <!-- Üst Bar (Navbar) -->
   <header class="navbar" id="top">
     <div class="container navbar-inner">
       <a href="#top" class="brand" aria-label="Kıraathane 101 Ana Sayfa">
-        <img src="assets/logo.png" alt="Kıraathane 101 Logosu" class="brand-logo" width="40" height="40" />
+        <img
+          src="assets/logo-80.png?v=1.1.0"
+          alt="Kıraathane 101 Logosu"
+          class="brand-logo"
+          width="40"
+          height="40"
+          decoding="async"
+        />
         <div class="brand-text">
           <span class="brand-title">Kıraathane 101</span>
           <span class="brand-sub">AKALAN STUDIO</span>
@@ -50,7 +62,7 @@
         <a href="#kontroller">Kontroller</a>
         <a href="#kurulum">Kurulum</a>
         <a
-          href="https://github.com/hattziii/kiraathane101/releases/latest"
+          href="https://github.com/hattziii/kiraathane101/releases/download/v1.1.0/Kiraathane101.exe"
           class="btn btn-gold btn-nav"
           data-download-btn
           target="_blank"
@@ -80,18 +92,27 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <!-- Hero Alanı -->
     <section class="hero" aria-label="Tanıtım">
       <div class="hero-bg" aria-hidden="true">
-        <img src="assets/hero_fps.webp" alt="" class="hero-bg-img" fetchpriority="high" />
+        <img
+          src="assets/hero_fps-1280.webp?v=1.1.0"
+          srcset="assets/hero_fps-640.webp?v=1.1.0 640w, assets/hero_fps-1280.webp?v=1.1.0 1280w, assets/hero_fps.webp?v=1.1.0 1920w"
+          sizes="100vw"
+          alt=""
+          class="hero-bg-img"
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+        />
         <div class="hero-vignette"></div>
       </div>
 
       <div class="container hero-content">
         <div class="version-pill" id="versionPill">
           <span class="pill-dot" aria-hidden="true"></span>
-          <span id="heroVersionTag">v1.0.0</span>
+          <span id="heroVersionTag">v1.1.0</span>
           <span class="pill-sep" aria-hidden="true">•</span>
           <span>Ücretsiz</span>
           <span class="pill-sep" aria-hidden="true">•</span>
@@ -103,14 +124,14 @@
         </h1>
 
         <p class="hero-subtitle">
-          4 kişilik bulut odalar, sıfır P2W, sıfır reklam. İnce belli çayını yudumla, nargileni tüttür,
+          4 kişilik bulut odalar, sıfır P2W, sıfır reklam. Rest çek, yan gözle dikiz at,
           3D Yazboz'a skoru yazdır ve maç sonu adisyonunu kaybedene kes.
         </p>
 
         <div class="hero-actions">
           <a
-            href="https://github.com/hattziii/kiraathane101/releases/latest"
-            class="btn btn-gold btn-lg"
+            href="https://github.com/hattziii/kiraathane101/releases/download/v1.1.0/Kiraathane101.exe"
+            class="btn btn-gold btn-lg hero-cta-primary"
             id="heroDownloadBtn"
             data-download-btn
             target="_blank"
@@ -128,15 +149,21 @@
             <span>Ekran Görüntüleri</span>
           </a>
 
-          <button type="button" class="btn btn-subtle btn-lg hidden" id="releaseNotesBtn">
+          <button
+            type="button"
+            class="btn btn-subtle btn-lg"
+            id="releaseNotesBtn"
+            aria-haspopup="dialog"
+            aria-controls="notesModal"
+          >
             <span>Sürüm Notları</span>
           </button>
         </div>
 
         <p class="hero-meta" id="heroMeta">
-          <span id="metaVersion">Sürüm v1.0.0</span>
+          <span id="metaVersion">Sürüm v1.1.0</span>
           <span class="meta-dot" aria-hidden="true">·</span>
-          <span id="metaSize">Tek Parça .exe (Kurulum Gerektirmez)</span>
+          <span id="metaSize">126.3 MB · Tek Parça .exe</span>
           <span class="meta-dot" aria-hidden="true">·</span>
           <span>Windows 10/11 64-bit</span>
         </p>
@@ -144,19 +171,19 @@
         <div class="hero-badges" aria-label="Öne çıkan değerler">
           <div class="mini-stat">
             <strong>4 Kişilik</strong>
-            <span>Bulut Odalar</span>
+            <span>Bulut Odalar &amp; REJOIN</span>
           </div>
           <div class="mini-stat">
             <strong>%100</strong>
             <span>Ücretsiz &amp; Reklamsız</span>
           </div>
           <div class="mini-stat">
-            <strong>Tek Dosya</strong>
-            <span>Kurulumsuz .exe</span>
+            <strong>126.3 MB</strong>
+            <span>Kurulumsuz Tek .exe</span>
           </div>
           <div class="mini-stat">
-            <strong>3D FPS</strong>
-            <span>Kıraathane Masası</span>
+            <strong>2K Atlas</strong>
+            <span>Kıraathane Gecesi 3D</span>
           </div>
         </div>
       </div>
@@ -182,10 +209,10 @@
                 <rect x="8.5" y="10" width="7" height="10" rx="1.5" />
               </svg>
             </div>
-            <h3>Eksiksiz 101 Okey Kuralları</h3>
+            <h3>Kıraathane Gecesi &amp; Saf 101 Kuralları</h3>
             <p>
-              Tekli ve Eşli modlar, Katlamalı veya Katlamasız baraj, Yardımlı/Yardımsız oyun ve
-              12-13-1 döngüsü dahil tüm klasik 101 kuralları eksiksiz işler.
+              Tekli/Eşli, Katlamalı/Katlamasız ve <code>4x (-404)</code> kurallarıyla birlikte varsayılan Kıraathane Gecesi:
+              <code>[R]</code> Rest Çek, <code>[E]</code> Dikiz, <code>[F]</code> Suçüstü ve <code>[G]</code> Masayı Devir!
             </p>
           </article>
 
@@ -198,10 +225,10 @@
                 <path d="M16 3.13a4 4 0 0 1 0 7.75" />
               </svg>
             </div>
-            <h3>4 Harfli Oda Kodu ile Bulut Çok Oyunculu</h3>
+            <h3>4 Harfli Oda Kodu &amp; 30 sn REJOIN</h3>
             <p>
-              Üyelik veya hesap açmadan 4 harfli kodu paylaş, arkadaşlarınla saniyeler içinde masaya otur.
-              Bağlantısı kopanın yerine akıllı bot devreye girer, oyun yarım kalmaz.
+              Üyelik açmadan 4 harfli kodu paylaş. İnternetin koparsa 30 sn görünmez koltuk koruma (<code>REJOIN</code>)
+              seni masaya geri alır; anlık isim değiştirme ve Host <strong>Kapı Zili</strong> onayı hazır.
             </p>
           </article>
 
@@ -212,10 +239,10 @@
                 <circle cx="12" cy="12" r="3" />
               </svg>
             </div>
-            <h3>3D Birinci Şahıs Kıraathane Atmosferi</h3>
+            <h3>Beyoğlu Gece Atmosferi &amp; 3D Ses</h3>
             <p>
-              PBR ceviz masa, yeşil çuha dokusu, gerçek cam ve pirinç detaylar, emaye sarkıt lamba
-              ve baktığın yöne dönen kafa takipli rakiplerle gerçek masa hissi.
+              3 ışıklı yeni gece sahnesi, yağmurlu pencere, son 10 taşta sıcak Gaz Lambası,
+              yenilenen çay/çuha/duman efektleri ve konumsal <code>AudioStreamPlayer3D</code> kıraathane sesleri.
             </p>
           </article>
 
@@ -229,10 +256,10 @@
                 <line x1="14" y1="2" x2="14" y2="4" />
               </svg>
             </div>
-            <h3>Çay, Nargile, İkram &amp; Maç Sonu Adisyonu</h3>
+            <h3>Çay, Nargile, İkram &amp; 3D Yazboz</h3>
             <p>
-              Çay, oralet, Türk kahvesi veya gazoz söyle; <em>"Masaya Benden!"</em> diyerek tüm masaya ısmarla.
-              3D Yazboz defterinden skoru izle, maç sonunda hesabı kaybedene kes.
+              Çay, oralet, Türk kahvesi veya gazoz söyle; içecek-duyarlı diyaloglarla tüm masaya ısmarla.
+              Türkçe ek uyumlu 3D Yazboz defterinden skoru izle, maç sonunda adisyonu kaybedene kes.
             </p>
           </article>
 
@@ -243,10 +270,10 @@
                 <polyline points="9 12 11 14 15 10" />
               </svg>
             </div>
-            <h3>Tamamen Ücretsiz, Reklamsız &amp; Sıfır P2W</h3>
+            <h3>Istaka 2.0, 2K Taş Atlası &amp; Sıfır P2W</h3>
             <p>
-              Çip satışı, enerji sayacı, çarkıfelek veya zorunlu reklam yok. İndir, aç ve
-              arkadaşlarınla dilediğin kadar kesintisiz oyna.
+              Serbest 3D taş sürükleme, araya kaydırma ve tek <strong>2K taş atlası</strong> ile keskin performans.
+              <code>Düşük / Orta / Sinematik</code> grafik profilleri; çip satışı, reklam veya bekleme yok.
             </p>
           </article>
 
@@ -259,10 +286,10 @@
                 <path d="M5 6L3 4" />
               </svg>
             </div>
-            <h3>Akıllı Türk Arketip Botlar</h3>
+            <h3>Akıllı Arketip Botlar &amp; Devam Etme</h3>
             <p>
-              Tek başına girdiğinde de masa doludur. Rıza Dayı, Meliha Abla, Cemal Amca ve
-              Hatice Teyze kendilerine özgü replikleri ve stratejik hamleleriyle masayı şenlendirir.
+              Rıza Dayı, Meliha Abla, Cemal Amca ve Hatice Teyze dürüst <code>Kolay / Orta / Usta</code>
+              seviyeleri ve <code>1x / 1.5x / 2x</code> hız seçenekleriyle masada. Tek oyunculu maçlara kaldığın yerden devam et.
             </p>
           </article>
         </div>
@@ -286,12 +313,17 @@
               type="button"
               class="gallery-trigger"
               data-lightbox-index="0"
+              aria-haspopup="dialog"
+              aria-controls="lightboxModal"
               aria-label="Birinci şahıs masa görünümünü tam ekran aç"
             >
               <img
-                src="assets/hero_fps.webp"
+                src="assets/hero_fps-1280.webp?v=1.1.0"
+                srcset="assets/hero_fps-640.webp?v=1.1.0 640w, assets/hero_fps-1280.webp?v=1.1.0 1280w, assets/hero_fps.webp?v=1.1.0 1920w"
+                sizes="(max-width: 720px) calc(100vw - 1.5rem), (max-width: 1200px) calc(100vw - 2.5rem), 1160px"
                 alt="Birinci şahıs bakış açısından 101 Okey ıstakası, taşlar ve rakipler"
                 loading="lazy"
+                decoding="async"
                 width="1920"
                 height="1080"
               />
@@ -308,12 +340,17 @@
               type="button"
               class="gallery-trigger"
               data-lightbox-index="1"
+              aria-haspopup="dialog"
+              aria-controls="lightboxModal"
               aria-label="Kıraathane genel görünümünü tam ekran aç"
             >
               <img
-                src="assets/screen_overview.webp"
+                src="assets/screen_overview-1280.webp?v=1.1.0"
+                srcset="assets/screen_overview-640.webp?v=1.1.0 640w, assets/screen_overview-1280.webp?v=1.1.0 1280w, assets/screen_overview.webp?v=1.1.0 1920w"
+                sizes="(max-width: 720px) calc(100vw - 1.5rem), (max-width: 1200px) calc(50vw - 2rem), 568px"
                 alt="Kıraathane odasının, çuhalı masanın ve 4 oyuncunun genel 3D görünümü"
                 loading="lazy"
+                decoding="async"
                 width="1920"
                 height="1080"
               />
@@ -330,12 +367,17 @@
               type="button"
               class="gallery-trigger"
               data-lightbox-index="2"
+              aria-haspopup="dialog"
+              aria-controls="lightboxModal"
               aria-label="Çay, nargile ve taş detay görünümünü tam ekran aç"
             >
               <img
-                src="assets/screen_closeup.webp"
+                src="assets/screen_closeup-1280.webp?v=1.1.0"
+                srcset="assets/screen_closeup-640.webp?v=1.1.0 640w, assets/screen_closeup-1280.webp?v=1.1.0 1280w, assets/screen_closeup.webp?v=1.1.0 1920w"
+                sizes="(max-width: 720px) calc(100vw - 1.5rem), (max-width: 1200px) calc(50vw - 2rem), 568px"
                 alt="İnce belli çay bardağı, pirinç nargile, küllük ve pahlı melamin taşların yakın çekimi"
                 loading="lazy"
+                decoding="async"
                 width="1920"
                 height="1080"
               />
@@ -357,16 +399,24 @@
           <span class="section-eyebrow">Kontroller &amp; Kısayollar</span>
           <h2 class="section-title">Saniyeler İçinde Alışılan Masa Kontrolleri</h2>
           <p class="section-desc">
-            Taşları fareyle sürükle-bırak yaparak diz, masaya aç veya klavye kısayollarıyla temponu hızlandır.
+            Taşları fareyle sürükle-bırak yaparak diz, Kıraathane Gecesi hamlelerini ve masa kısayollarını tek tuşla kullan.
           </p>
         </div>
 
         <div class="controls-grid">
           <div class="card control-card">
+            <kbd class="keycap">Sol Tık</kbd>
+            <div class="control-info">
+              <h3>Sürükle &amp; Bırak (Istaka 2.0)</h3>
+              <p>Taşları serbestçe araya kaydırarak diz, sürükleyip masaya aç veya bitişik perleri böl.</p>
+            </div>
+          </div>
+
+          <div class="card control-card">
             <kbd class="keycap">Sağ Tık</kbd>
             <div class="control-info">
-              <h3>Etrafa Bak</h3>
-              <p>Basılı tutup fareyi kaydırarak masayı, rakipleri ve kıraathaneyi incele.</p>
+              <h3>Etrafa Bak &amp; Per Hariç Tut</h3>
+              <p>Basılı tutup masayı ve rakipleri incele; ıstaka taşlarında per hariç tutmak için sağ tıkla.</p>
             </div>
           </div>
 
@@ -374,7 +424,7 @@
             <kbd class="keycap">Space</kbd>
             <div class="control-info">
               <h3>Istakaya Odaklan</h3>
-              <p>Tek tuşla ıstaka yakın bakışı ile genel masa görünümü arasında geç.</p>
+              <p>Tek tuşla ıstaka yakın bakışı ile genel masa görünümü arasında geçiş yap.</p>
             </div>
           </div>
 
@@ -403,10 +453,26 @@
           </div>
 
           <div class="card control-card">
-            <kbd class="keycap">F11</kbd>
+            <kbd class="keycap">R</kbd>
             <div class="control-info">
-              <h3>Tam Ekran</h3>
-              <p>İstediğin an çerçevesiz tam ekran ve pencere modu arasında geçiş yap.</p>
+              <h3>Rest Çek</h3>
+              <p><em>"Açıyorum Ulan!"</em> — 2 tur içinde açarsan <code>x2</code> kazan, açamazsan <code>+202</code> ceza ye.</p>
+            </div>
+          </div>
+
+          <div class="card control-card">
+            <kbd class="keycap">E / F</kbd>
+            <div class="control-info">
+              <h3>Dikiz &amp; Suçüstü</h3>
+              <p><code>E</code> ile yan gözle dikiz at; dikiz yapanı fark ettiğinde <code>F</code> ile suçüstü yakala (<code>+101</code>).</p>
+            </div>
+          </div>
+
+          <div class="card control-card">
+            <kbd class="keycap">G / Esc / F11</kbd>
+            <div class="control-info">
+              <h3>Masa Devir, Menü &amp; Ekran</h3>
+              <p>Ağır kaybeden <code>G</code> ile masayı devirir; <code>Esc</code> menüyü, <code>F11</code> tam ekranı açar.</p>
             </div>
           </div>
         </div>
@@ -428,7 +494,7 @@
           <div class="card step-card">
             <span class="step-num">1</span>
             <h3>Tek Parça .exe'yi İndir</h3>
-            <p>Yukarıdaki altın butondan güncel Windows 64-bit <code>Kiraathane101.exe</code> dosyasını indir.</p>
+            <p>Yukarıdaki altın butondan güncel Windows 64-bit <code>Kiraathane101.exe</code> (126.3 MB) dosyasını indir.</p>
           </div>
           <div class="card step-card">
             <span class="step-num">2</span>
@@ -443,8 +509,8 @@
         </div>
 
         <div class="install-bottom">
-          <!-- Windows Defender SmartScreen Bilgi Kutusu -->
-          <aside class="smartscreen-box" aria-label="Windows SmartScreen Rehberi">
+          <!-- Windows Defender SmartScreen Bilgi Kutusu + SHA-256 -->
+          <aside class="smartscreen-box" aria-label="Windows SmartScreen ve SHA-256 Doğrulama Rehberi">
             <div class="smartscreen-head">
               <div class="smartscreen-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -469,6 +535,40 @@
               <li>Altta beliren <strong>"Yine de çalıştır"</strong> butonuna bas.</li>
               <li>Windows tercihini hatırlar; sonraki açılışlarda bir daha sormaz.</li>
             </ol>
+
+            <div class="sha256-verify">
+              <div class="sha256-header">
+                <strong class="sha256-title">Resmi Dosya Doğrulama (SHA-256 · <span id="sha256Version">v1.1.0</span>)</strong>
+                <span class="sha256-status" id="sha256Status" aria-live="polite"></span>
+              </div>
+
+              <div class="sha256-row">
+                <code class="sha256-hash" id="sha256Value">b94474ea503c469803caa7a984836f88d2ceefa0c2e0ab8a2cc7293de973c64e</code>
+                <button type="button" class="sha-copy-btn" data-copy-target="sha256Value" aria-label="SHA-256 özetini kopyala">
+                  Kopyala
+                </button>
+              </div>
+
+              <div class="sha256-cmd-group">
+                <span class="sha256-cmd-label">CMD:</span>
+                <div class="sha256-row">
+                  <code class="sha256-cmd" id="sha256Cmd">certutil -hashfile Kiraathane101.exe SHA256</code>
+                  <button type="button" class="sha-copy-btn" data-copy-target="sha256Cmd" aria-label="CMD doğrulama komutunu kopyala">
+                    Kopyala
+                  </button>
+                </div>
+              </div>
+
+              <div class="sha256-cmd-group">
+                <span class="sha256-cmd-label">PowerShell:</span>
+                <div class="sha256-row">
+                  <code class="sha256-cmd" id="sha256PsCmd">Get-FileHash .\Kiraathane101.exe -Algorithm SHA256</code>
+                  <button type="button" class="sha-copy-btn" data-copy-target="sha256PsCmd" aria-label="PowerShell doğrulama komutunu kopyala">
+                    Kopyala
+                  </button>
+                </div>
+              </div>
+            </div>
           </aside>
 
           <!-- Sistem Gereksinimleri -->
@@ -489,29 +589,27 @@
               </li>
               <li>
                 <span class="spec-label">Disk Alanı</span>
-                <span class="spec-val">~150 MB boş alan</span>
+                <span class="spec-val">~150 MB (indirme: <span id="specsDownloadSize">126.3 MB</span>)</span>
               </li>
               <li>
                 <span class="spec-label">İnternet</span>
                 <span class="spec-val">Yalnızca çevrimiçi odalar için (botlarla çevrimdışı oynanır)</span>
               </li>
             </ul>
-            <div class="specs-cta">
-              <a
-                href="https://github.com/hattziii/kiraathane101/releases/latest"
-                class="btn btn-gold btn-full"
-                data-download-btn
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                  <polyline points="7 10 12 15 17 10" />
-                  <line x1="12" y1="15" x2="12" y2="3" />
-                </svg>
-                <span>Kıraathane 101'i İndir (.exe)</span>
-              </a>
-            </div>
+            <a
+              href="https://github.com/hattziii/kiraathane101/releases/download/v1.1.0/Kiraathane101.exe"
+              class="btn btn-gold btn-full"
+              data-download-btn
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Kıraathane 101'i İndir (.exe)</span>
+            </a>
           </div>
         </div>
       </div>
@@ -522,7 +620,14 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="assets/logo.png" alt="Kıraathane 101" class="footer-logo" width="36" height="36" />
+        <img
+          src="assets/logo-80.png?v=1.1.0"
+          alt="Kıraathane 101"
+          class="footer-logo"
+          width="36"
+          height="36"
+          decoding="async"
+        />
         <div>
           <strong class="footer-studio">AKALAN STUDIO</strong>
           <p class="footer-note">Arkadaşlarla masa başı keyfi için geliştirildi.</p>
@@ -530,9 +635,9 @@
       </div>
 
       <div class="footer-meta">
-        <span class="footer-version" id="footerVersion">Kıraathane 101 · v1.0.0</span>
+        <span id="footerVersion">Kıraathane 101 · v1.1.0</span>
         <a
-          href="https://github.com/hattziii/kiraathane101/releases/latest"
+          href="https://github.com/hattziii/kiraathane101/releases/tag/v1.1.0"
           class="footer-link"
           target="_blank"
           rel="noopener noreferrer"
@@ -545,14 +650,19 @@
 
   <!-- Lightbox Modal -->
   <div class="modal-backdrop hidden" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Ekran görüntüsü önizleme">
-    <div class="lightbox-shell">
-      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Kapat">&times;</button>
-      <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Önceki görsel">&#8249;</button>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Kapat">&times;</button>
+    <div class="lightbox-shell" id="lightboxShell">
       <figure class="lightbox-figure">
-        <img src="" alt="" id="lightboxImg" />
+        <div class="lightbox-stage">
+          <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Önceki görsel">&#8249;</button>
+          <div class="lightbox-media">
+            <img alt="" id="lightboxImg" />
+          </div>
+          <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Sonraki görsel">&#8250;</button>
+          <span class="lightbox-counter" id="lightboxCounter" aria-live="polite">1 / 3</span>
+        </div>
         <figcaption id="lightboxCaption"></figcaption>
       </figure>
-      <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Sonraki görsel">&#8250;</button>
     </div>
   </div>
 
@@ -562,14 +672,23 @@
       <div class="notes-header">
         <div>
           <span class="section-eyebrow">Güncel Yayın</span>
-          <h3 id="notesModalTitle">Sürüm Notları</h3>
+          <h2 id="notesModalTitle">Sürüm Notları (v1.1.0)</h2>
         </div>
         <button type="button" class="notes-close" id="notesClose" aria-label="Kapat">&times;</button>
       </div>
-      <div class="notes-body" id="notesBody"></div>
+      <div class="notes-body" id="notesBody">
+        <h3>Kıraathane 101 v1.1.0 — "Kıraathane Gecesi"</h3>
+        <ul>
+          <li><strong>Kıraathane Gecesi Modu (Varsayılan):</strong> <code>[R]</code> Rest Çek (<em>"Açıyorum Ulan!"</em> — 2 turda aç x2, açamazsan +202), <code>[E]</code> Yan Gözle Dikiz / <code>[F]</code> Suçüstü (<code>+101</code>), el sonu <code>1,2 sn</code> ıstaka devirme ve ağır kaybedene <code>[G]</code> Masayı Devir! <em>(Klasik isteyenler için Saf 101 Masası menüde.)</em></li>
+          <li><strong>Beyoğlu Gece Atmosferi &amp; 3D Ses:</strong> 3 ışıklı yeni gece sahnesi, yağmurlu pencere, son 10 taşta opsiyonel sıcak Gaz Lambası, yenilenen çay/çuha/duman ve <code>AudioStreamPlayer3D</code> konumsal kıraathane sesleri (gong/zil kaldırıldı, içecek-duyarlı diyaloglar eklendi).</li>
+          <li><strong>Istaka 2.0 &amp; 101 Kural İyileştirmeleri:</strong> Serbest 3D taş sürükleme, araya kaydırma (insert), boşluksuz bitişik per bölme, sağ tıkla per hariç tutma, <code>4x (-404)</code> çarpan istiflemesi, 4 kural hatası düzeltmesi, dürüst <code>Kolay/Orta/Usta</code> botlar (<code>1x / 1.5x / 2x</code> hız) ve tek oyunculu maç ortası devam etme (Resume).</li>
+          <li><strong>Çok Oyunculu Yükseltmesi:</strong> İnternet kopunca <strong>30 sn görünmez koltuk koruma (REJOIN)</strong>, <strong>lobi ve maç içi anlık isim değiştirme</strong> (Türkçe ek uyumlu Yazboz/Adisyon senkronu), Host <strong>Kapı Zili</strong> katılım onayı ve güçlendirilmiş relay güvenliği.</li>
+          <li><strong>Performans &amp; Açılış:</strong> 106 canlı SubViewport yerine tek <strong>2K taş atlası</strong> (belirgin Sarı kontrastı), <code>Düşük / Orta / Sinematik</code> grafik profilleri, sade <code>BootLoader</code> açılışı, banding'siz dithered stüdyo girişi ve <strong>0 ObjectDB exit leak</strong>.</li>
+        </ul>
+      </div>
       <div class="notes-footer">
         <a
-          href="https://github.com/hattziii/kiraathane101/releases/latest"
+          href="https://github.com/hattziii/kiraathane101/releases/tag/v1.1.0"
           class="btn btn-ghost"
           id="notesGithubLink"
           target="_blank"
@@ -578,7 +697,7 @@
           GitHub'da Görüntüle
         </a>
         <a
-          href="https://github.com/hattziii/kiraathane101/releases/latest"
+          href="https://github.com/hattziii/kiraathane101/releases/download/v1.1.0/Kiraathane101.exe"
           class="btn btn-gold"
           data-download-btn
           target="_blank"
@@ -590,6 +709,6 @@
     </div>
   </div>
 
-  <script src="app.js" defer></script>
+  <script src="app.js?v=1.1.0" defer></script>
 </body>
 </html>
